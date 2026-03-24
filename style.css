@@ -1,0 +1,86 @@
+
+body {
+    max-width: 1200px;
+}
+main {
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace;
+    color: azure;
+    display: grid;
+    grid-template-areas: 
+    "he he he"
+    "as ar ar"
+    "as ar ar"
+    "fo fo fo";
+}
+
+header {
+    grid-area: he;
+    background-color: rgb(197, 146, 245);
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+nav a {
+    color: azure;
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover{
+    background-color: blueviolet;
+    color: red;
+}
+
+aside {
+    padding: 10px;
+    grid-template-columns: 1fr;
+    grid-area: as;
+    background-color: rgb(172, 97, 243);
+}
+
+div h2 {
+    font-weight: 900;
+    font-style: italic;
+}
+article h1{
+    letter-spacing: 2pt;
+}
+article {
+    grid-area: ar;
+    background-color: rgb(148, 58, 233);
+}
+section {
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+img {
+    border: 1px black solid;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+}
+footer {
+    text-align: center;
+    grid-area: fo;
+}
+@media (max-width: 800px) {
+    main{
+        font-size: 2vw;
+        max-width: 100%;
+        grid-template-areas: 
+    "he he"
+    "ar ar"
+    "as as"
+    "fo fo";
+        }
+        nav {
+            grid-template-columns: 1fr;
+        }
+        section {
+            grid-template-columns: 1fr;
+        }
+        
+  }
