@@ -1,8 +1,6 @@
-
-body {
-    max-width: 1200px;
-}
 main {
+    max-width: 1200px;
+    margin: auto;
     text-align: justify;
     font-family: 'Courier New', Courier, monospace;
     color: azure;
